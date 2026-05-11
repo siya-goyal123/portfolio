@@ -83,7 +83,7 @@ function App() {
 
       <div id="contact">
         <h2>Contact</h2>
-      <p>Gmail: <a href="mailto:goyalsiya091@gmail.com">goyalsiya091@gmail.com</a></p>
+      <p>Gmail: <a href="mailto:siyagoyal582@gmail.com">goyalsiya091@gmail.com</a></p>
       <p>GitHub: <a href="https://github.com/siya-goyal123" target="_blank" rel="noreferrer">github.com/siya-goyal123</a></p>
       <p>LinkdIn: <a href="https://www.linkedin.com/in/siya-goyal-7399943a9" target="_blank" rel="noreferrer">linkdin.com/in/siya-goyal-7399943a9</a></p>
 
